@@ -1,0 +1,3 @@
+MB.ONE fiş okuyucusu: Tesseract.js ve Tesseract.js-core (Apache-2.0, LICENSE-*.txt).
+Türkçe dil verisi tur.traineddata: tesseract-ocr/tessdata_best (Apache-2.0), @tesseract.js-data/tur (MIT) paketinden.
+Okuma cihazda yapılır; fotoğraf bir sunucuya gönderilmez.

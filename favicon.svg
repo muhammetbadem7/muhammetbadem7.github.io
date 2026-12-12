@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- MB.ONE uygulama ikonu: obsidyen zemin, tek çizgi titanyum "MB" ve imza noktası.
+       Degradeler userSpaceOnUse: düz çizgilerde nesne-sınırlı degrade çizilmez. -->
+  <defs>
+    <radialGradient id="bg" cx="0.28" cy="0.18" r="1.05">
+      <stop offset="0" stop-color="#2a2a2f"/>
+      <stop offset="0.55" stop-color="#131315"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="ti" gradientUnits="userSpaceOnUse" x1="230" y1="250" x2="800" y2="790">
+      <stop offset="0" stop-color="#f5f2ec"/>
+      <stop offset="0.48" stop-color="#b3ada2"/>
+      <stop offset="0.72" stop-color="#8f897e"/>
+      <stop offset="1" stop-color="#e4dfd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ti)" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" transform="translate(-30 0)">
+    <path d="M258 682V342l128 190 128-190v340"/>
+    <path d="M592 342v340"/>
+    <path d="M592 342h88a85 85 0 0 1 0 170h-88"/>
+    <path d="M592 512h100a85 85 0 0 1 0 170H592"/>
+  </g>
+  <circle cx="822" cy="682" r="31" fill="#d9d4ca"/>
+</svg>

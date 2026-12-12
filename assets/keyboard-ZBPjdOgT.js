@@ -1,0 +1,1 @@
+import{q as e}from"./haptics-CKnU91ig.js";var t;function n(){e()&&(t||(t=document.createElement(`input`),t.type=`text`,t.className=`keyboard-primer`,t.tabIndex=-1,t.setAttribute(`aria-hidden`,`true`),document.body.appendChild(t)),t.focus({preventScroll:!0}))}function r(){t&&document.activeElement===t&&t.blur()}export{r as n,n as t};

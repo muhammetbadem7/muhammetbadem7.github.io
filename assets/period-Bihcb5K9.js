@@ -1,0 +1,1 @@
+import{a as e}from"./router-C9y29fCu.js";function t(){let[t,n]=e(),r=t.get(`p`)===`month`?`month`:`week`,i=Number.parseInt(t.get(`o`)??`0`,10),a=Number.isFinite(i)?Math.min(0,Math.max(i,-120)):0;return{kind:r,offset:a,query:`p=${r}&o=${a}`,set:(e,t)=>n({p:e,o:String(t)},{replace:!0})}}export{t};
