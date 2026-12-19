@@ -1,0 +1,1 @@
+var e={ç:`c`,ğ:`g`,ı:`i`,ö:`o`,ş:`s`,ü:`u`,â:`a`,î:`i`,û:`u`,"’":`'`,"‘":`'`,"`":`'`};function t(t){return Array.from(t,t=>{let n=t.toLocaleLowerCase(`tr`),r=n.length===1?n:t.toLowerCase().charAt(0);return e[r]??r}).join(``)}export{t};

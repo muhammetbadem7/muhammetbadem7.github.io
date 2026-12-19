@@ -1,0 +1,1 @@
+import{l as e}from"./dates-BEYwZ9wN.js";function t(t,n){if(!t)return``;let r=Math.max(0,Math.round((n-t)/6e4));if(r<1)return`Az önce`;if(r<60)return`${r} dk`;let i=Math.round(r/60);if(i<24)return`${i} sa`;let a=Math.round(i/24);return a<7?`${a} gün`:e(new Date(t),new Date(n))}export{t};

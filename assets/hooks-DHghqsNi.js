@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-DUjHZjTj.js";import{i as t}from"./react-DN_YpDKP.js";var n=e(t(),1);function r(e){return(0,n.useSyncExternalStore)(e.subscribe,e.getSnapshot,e.getSnapshot)}function i(e,t){let{items:i}=r(e);return(0,n.useMemo)(()=>t?i.find(e=>e.id===t):void 0,[i,t])}export{i as n,r as t};

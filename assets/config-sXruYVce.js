@@ -1,0 +1,1 @@
+import{b as e}from"./db-DZyiIMeK.js";import{t}from"./platform-C3mlilLa.js";var n=`https://www.googleapis.com/auth/gmail.readonly`;function r(e){let t=typeof e==`string`?e.trim():``;return/^[0-9]+-[0-9a-z]+\.apps\.googleusercontent\.com$/.test(t)?t:null}var i=r(void 0);function a(n,r=i,a=e()){return r!==null&&!a&&t(n,`gmail_browser`,!1)}export{n,a as r,i as t};

@@ -1,0 +1,1 @@
+import{g as e,p as t}from"./logic-BVwNnb2s.js";var n=()=>typeof navigator<`u`&&typeof navigator.clipboard?.readText==`function`;async function r(){try{let n=(await navigator.clipboard.readText()).trim();return t(n)??(e(n)?n:null)}catch{return null}}export{r as n,n as t};

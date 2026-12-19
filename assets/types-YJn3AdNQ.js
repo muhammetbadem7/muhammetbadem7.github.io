@@ -1,0 +1,1 @@
+var e={invalid:`Adres geçersiz`,blocked:`Bu adrese izin verilmiyor`,timeout:`Kaynak zamanında yanıt vermedi`,too_large:`Kaynak çok büyük`,http:`Kaynak hata döndürdü`,not_feed:`Bu adreste RSS ya da Atom akışı bulunamadı`,network:`Kaynağa ulaşılamadı`,limit:`Çok fazla istek; biraz sonra yenilenecek`};export{e as t};

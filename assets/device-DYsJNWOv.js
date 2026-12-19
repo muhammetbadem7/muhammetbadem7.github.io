@@ -1,0 +1,1 @@
+function e(){let{userAgent:e,platform:t,maxTouchPoints:n}=navigator;return/iPad|iPhone|iPod/.test(e)||t===`MacIntel`&&n>1}function t(){return navigator.standalone===!0||window.matchMedia(`(display-mode: standalone)`).matches}function n(){let n=document.documentElement;n.classList.toggle(`is-ios`,e()),n.classList.toggle(`is-standalone`,t())}export{t as n,n as r,e as t};
