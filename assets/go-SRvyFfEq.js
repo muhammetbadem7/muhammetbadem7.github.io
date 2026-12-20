@@ -1,0 +1,1 @@
+import{n as e}from"./toasts-BNKHT5ZP.js";import{t}from"./haptics-_zrHyuQV.js";import{C as n,S as r,m as i}from"./store-CZk_0D9s.js";function a(a,o){try{i(a,o)}catch(i){t(`warning`),e(i instanceof r?i.message:n(`network`))}}export{a as t};

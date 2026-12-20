@@ -1,0 +1,1 @@
+function e(e){return e.toLocaleUpperCase(`tr-TR`).replace(/İ/g,`I`).replace(/Ş/g,`S`).replace(/Ğ/g,`G`).replace(/Ü/g,`U`).replace(/Ö/g,`O`).replace(/Ç/g,`C`).replace(/Â/g,`A`).replace(/Î/g,`I`).replace(/Û/g,`U`)}export{e as t};

@@ -1,0 +1,1 @@
+var e=`bg-primary`,t=`bg-ink-3`;export{e as n,t};

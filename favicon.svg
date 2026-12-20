@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 48 48">
+  <!-- MB.ONE işareti (Titanium rozet, şeffaf köşeler): iOS açılış görselleri ve favicon bundan üretilir. src/ui/Logo.tsx'teki
+       TiMonogram'ın koyu tonuyla aynı çizim. -->
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2332"/>
+      <stop offset="1" stop-color="#090c13"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4d2ff" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#91afff" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="35">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.38" stop-color="#c9d3e6"/>
+      <stop offset="0.5" stop-color="#5d6880"/>
+      <stop offset="0.58" stop-color="#f1f5fd"/>
+      <stop offset="1" stop-color="#93a0bb"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#badge)"/>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#sheen)"/>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="12.5" fill="none" stroke="url(#rim)"/>
+  <path d="M9.5 34V14l8 12.5L25.5 14v20M25.5 14h6.9a4.8 4.8 0 0 1 0 9.6h-6.9M25.5 23.6h7.7a5.2 5.2 0 0 1 0 10.4h-7.7" fill="none" stroke="#000000" stroke-opacity="0.55" stroke-width="3.4" stroke-linejoin="miter" transform="translate(0 0.9)"/>
+  <path d="M9.5 34V14l8 12.5L25.5 14v20M25.5 14h6.9a4.8 4.8 0 0 1 0 9.6h-6.9M25.5 23.6h7.7a5.2 5.2 0 0 1 0 10.4h-7.7" fill="none" stroke="url(#chrome)" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="square"/>
+</svg>

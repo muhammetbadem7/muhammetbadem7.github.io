@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>MB.ONE · Gizlilik</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f4f0;
+    --card: #ffffff;
+    --ink: #1d1c1a;
+    --ink-2: #5c5a55;
+    --line: rgba(0, 0, 0, 0.08);
+    --accent: #1d1c1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f0f0e;
+      --card: #1a1a19;
+      --ink: #f2f1ed;
+      --ink-2: #a3a19b;
+      --line: rgba(255, 255, 255, 0.1);
+      --accent: #f2f1ed;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--ink-2); font-size: 14px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 18px 14px; margin-top: 20px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0 8px; }
+  code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MB.ONE gizlilik politikası</h1>
+  <p class="muted">Son güncelleme: 18 Aralık 2026 · <a href="/">Uygulamaya dön</a></p>
+
+  <p>MB.ONE kişisel kullanım için yapılmış bir iş ve hayat yönetimi uygulamasıdır: görevler, finans, ajanda, müşteriler ve
+  projeler. Bu sayfa uygulamanın hangi bilgileri nasıl kullandığını anlatır.</p>
+
+  <div class="card">
+    <h2>Verileriniz nerede durur</h2>
+    <ul>
+      <li>Girdiğiniz kayıtlar önce cihazınızda saklanır.</li>
+      <li>Hesapla giriş yaptığınızda kayıtlarınız uygulamanın Supabase veritabanıyla eşitlenir. Veritabanı kuralları her
+        kullanıcının yalnız kendi kayıtlarını görmesine izin verir.</li>
+      <li>Giriş, hesap oluşturma ve şifre sıfırlama formlarında bot koruması açıksa Cloudflare Turnstile doğrulaması çalışır.
+        Cloudflare, formu bir kişinin doldurduğunu anlamak için gereken teknik bilgileri (IP adresi, tarayıcı özellikleri)
+        işler; MB.ONE bunları görmez ve saklamaz. Ayrıntı:
+        <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare Gizlilik Politikası</a>.</li>
+      <li>İşleme eklediğiniz fiş ve fatura dosyaları cihazınızda ve özel bir depolama alanında, yalnız sizin klasörünüzde
+        durur. Fotoğraflar yüklenmeden önce küçültülür ve konum bilgileri silinir.</li>
+      <li>Aynı kişinin hesaplarını (ek e-posta ve telefon, Telegram, Instagram) müşteri kartına yalnız siz birleştirirsiniz:
+        uygulama öneri gösterir, Birleştir'e basmadıkça hiçbir hesap karta bağlanmaz. Bağ kartla birlikte saklanır ve eşitlenir;
+        yalnız o çalışma alanının üyeleri görür. Ayır ile ya da kart silinince kalkar. Mesajların kendisi karta kopyalanmaz.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Google verileri</h2>
+    <p>Google hesabınızı bağlamak isteğe bağlıdır. Bağlarsanız uygulama yalnız okuma izni ister:</p>
+    <ul>
+      <li><strong>Google Takvim</strong> (<code>calendar.events.readonly</code>): birincil takviminizdeki yaklaşan
+        etkinliklerin başlığı, zamanı, yeri, toplantı bağlantısı ve sizin katılım yanıtınız. Günlük planda gösterilir;
+        çevrimdışıyken de görünsün diye yalnız cihazınızda saklanır.</li>
+      <li><strong>Gmail</strong> (<code>gmail.readonly</code>): iletilerin gönderenini, konusunu, tarihini, Gmail'in kısa
+        önizleme metnini ve okunmamış ya da önemli işaretini. İletinin tamamı ve ekleri okunmaz. E-postalar hiçbir yerde
+        saklanmaz; yalnız uygulama açıkken ekranda gösterilir.</li>
+      <li><strong>Hesabınızın e-posta adresi</strong> (<code>openid</code>, <code>email</code>): hangi Google hesabının
+        bağlı olduğunu göstermek için.</li>
+    </ul>
+    <p>Uygulama Google'a hiçbir şey yazmaz: e-posta göndermez, takviminizi değiştirmez.</p>
+    <p>Google'ın verdiği erişim belirteci yalnız sunucuda, Supabase Vault'ta şifreli saklanır; tarayıcınıza ya da
+    cihazınıza gönderilmez.</p>
+    <p><strong>Tarayıcı modu (isteğe bağlı; yalnız etkinleştirildiğinde Entegrasyonlar'da görünür):</strong> Gmail'i bu
+    modda bağlarsanız e-postalar Google'dan doğrudan cihazınıza gelir; MB.ONE sunucusundan geçmez ve hiçbir yerde
+    saklanmaz. Erişim belirteci en çok bir saat yalnız o tarayıcı sekmesinin belleğinde ve oturum deposunda durur; sunucuya
+    gönderilmez. Bu e-postalardan oluşturduğunuz kayıtlara yalnız konu, gönderen ve Gmail bağlantısı yazılır.</p>
+    <p>Google verileri yalnız size uygulamada göstermek için kullanılır. Kimseyle paylaşılmaz, satılmaz, reklam için ya da
+    yapay zekâ modellerini eğitmek için kullanılmaz.</p>
+    <p>MB.ONE'un Google API'lerinden aldığı bilgileri kullanması ve aktarması, Sınırlı Kullanım (Limited Use) şartları
+    dahil <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API
+    Services User Data Policy</a>'ye uyar.</p>
+  </div>
+
+  <div class="card">
+    <h2>Instagram verileri</h2>
+    <p>Instagram profesyonel hesabınızı (işletme ya da içerik üreticisi) bağlamak isteğe bağlıdır ve bir çalışma alanına
+    (işletmeye) yapılır. Bağlantı Instagram'ın kendi girişiyle kurulur; uygulama yalnız gereken izinleri ister:</p>
+    <ul>
+      <li><strong>Temel bilgiler</strong> (<code>instagram_business_basic</code>): hesap kimliği, kullanıcı adı, ad, profil
+        resmi, takipçi, takip ve gönderi sayıları; Social Studio raporunda gönderileriniz ve istatistikleri.</li>
+      <li>Yalnız siz açarsanız: <strong>yayın</strong> (<code>instagram_business_content_publish</code>) onayladığınız
+        içeriği paylaşmak için; <strong>yorumlar</strong> (<code>instagram_business_manage_comments</code>) yorumları
+        göstermek, onayladığınız yanıtı göndermek ya da yorumu gizlemek için; <strong>mesajlar</strong>
+        (<code>instagram_business_manage_messages</code>) konuşmaları göstermek ve onayladığınız yanıtı göndermek için.</li>
+    </ul>
+    <p>Uygulama kendiliğinden hiçbir şey paylaşmaz, yanıtlamaz ya da göndermez: her gönderi, yanıt ve mesaj sizin açık
+    onayınızla gider.</p>
+    <p>Instagram'ın verdiği erişim belirteci yalnız sunucuda, Supabase Vault'ta şifreli saklanır; tarayıcınıza ya da
+    cihazınıza gönderilmez. Belirteç süresi dolmadan sunucuda yenilenir. Bağlı hesabın özeti ve raporu, o çalışma alanının
+    üyelerine görünür.</p>
+    <p>Instagram verileri yalnız size uygulamada göstermek için kullanılır. Kimseyle paylaşılmaz, satılmaz, reklam için ya da
+    yapay zekâ modellerini eğitmek için kullanılmaz.</p>
+  </div>
+
+  <div class="card">
+    <h2>Telegram verileri</h2>
+    <p>Telegram botu bağlamak isteğe bağlıdır ve bir çalışma alanına (işletmeye) yapılır. MB.ONE yalnız Telegram Bot API'yi
+    kullanır: kişisel Telegram hesabınıza bağlanmaz, kişisel sohbetlerinizi okuyamaz. Bağlanan bot, sizin Telegram'da
+    @BotFather ile oluşturduğunuz bottur.</p>
+    <ul>
+      <li><strong>Bot belirteci:</strong> bağlarken bir kez girersiniz. Yalnız sunucuda, Supabase Vault'ta şifreli saklanır;
+        tarayıcınıza ya da cihazınıza geri gönderilmez. Telegram'ın mesajları iletirken kullandığı doğrulama sırrının sunucuda
+        yalnız özeti tutulur.</li>
+      <li><strong>Bota yazılan mesajlar:</strong> biri bota özel olarak yazdığında Telegram mesajı MB.ONE sunucusuna iletir.
+        Yalnız gereken alanlar saklanır: kişinin Telegram'daki adı ve kullanıcı adı, mesajın metni (dosyalarda yalnız açıklaması
+        ve türü), zamanı ve sizin onayınızla gönderilen yanıtlar. Fotoğraf, ses ve dosyaların kendisi indirilmez; gruplardaki
+        mesajlar saklanmaz. Mesajlar en çok 30 gün saklanır, sonra kendiliğinden silinir. Bir mesajı kendiniz göreve ya da
+        nota kaydederseniz (pencere dolu açılır, Ekle'ye basınca kaydedilir) o görev ya da not siz silene dek kalır.</li>
+      <li><strong>Okundu ve sessize alma:</strong> hangi mesajları okuduğunuz ve sessize aldığınız konuşmalar yalnız o cihazda
+        tutulur; sunucuya gönderilmez ve hesaptan çıkınca cihazdan silinir.</li>
+      <li><strong>Kanallar:</strong> paylaşım için eklediğiniz kanal ve grupların adı, herkese açık adı ve botun oradaki paylaşım
+        yetkisi.</li>
+    </ul>
+    <p>Uygulama kendiliğinden hiçbir şey paylaşmaz ya da göndermez: her kanal gönderisi ve her yanıt sizin açık onayınızla gider;
+    bota yazanlara otomatik yanıt verilmez. Bot kimseye ilk yazamaz.</p>
+    <p>Telegram verileri yalnız size ve o çalışma alanının üyelerine uygulamada göstermek için kullanılır. Kimseyle paylaşılmaz,
+    satılmaz, reklam için ya da yapay zekâ modellerini eğitmek için kullanılmaz. Mesajlar Telegram üzerinden gelip gittiği için
+    <a href="https://telegram.org/privacy" rel="noopener noreferrer">Telegram Gizlilik Politikası</a> da geçerlidir.</p>
+  </div>
+
+  <div class="card">
+    <h2>YouTube verileri</h2>
+    <p>YouTube hesabınızı bağlamak isteğe bağlıdır ve yalnız etkinleştirildiğinde Video Merkezi'nde görünür. MB.ONE,
+    YouTube API Hizmetlerini kullanır. Bağlarsanız uygulama yalnız okuma izni ister (<code>youtube.readonly</code>):
+    aboneliklerinizi, oynatma listelerinizi ve beğendiğiniz videoları size göstermek ve seçtiğiniz kanalları Video
+    Merkezi'ne eklemek için. Uygulama YouTube'a hiçbir şey yazmaz.</p>
+    <p>Erişim belirteci en çok bir saat yalnız o tarayıcı sekmesinin belleğinde ve oturum deposunda durur; sunucuya
+    gönderilmez. Liste bilgileri en çok 30 gün yalnız cihazınızda önbellekte tutulur ve günde bir yenilenir.</p>
+    <p>YouTube hesabınızı bağlayarak <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Hizmet
+    Şartları</a>'nı kabul etmiş olursunuz; YouTube verileri için
+    <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a> da geçerlidir.
+    İzni uygulamada "Bağlantıyı kes" ile ya da
+    <a href="https://security.google.com/settings/security/permissions" rel="noopener noreferrer">Google güvenlik
+    ayarlarınızdan</a> istediğiniz zaman kaldırabilirsiniz.</p>
+  </div>
+
+  <div class="card">
+    <h2>Hava durumu</h2>
+    <p>Günüm'deki hava durumu kutusu isteğe bağlıdır ve varsayılan olarak kapalıdır. Açıp "Konumumu kullan"a basarsanız
+    tarayıcınız konum izni sorar; konum yalnız bir kez alınır, yaklaşık 1 km'ye (iki ondalık basamağa) yuvarlanır ve yalnız
+    cihazınızda saklanır. Hava durumu için bu yuvarlanmış konum, oturumunuzla MB.ONE'ın sunucusuna gönderilir; sunucu
+    tahmini Norveç Meteoroloji Enstitüsü'nden (<a href="https://www.met.no/en" rel="noopener noreferrer">MET Norway</a>)
+    alır. MET Norway'e sizin IP adresiniz ya da hesabınız gitmez, yalnız yuvarlanmış konum gider. MB.ONE konumunuzu
+    sunucuda saklamaz; sunucu aynı yerin tahminini kısa süre (en çok birkaç saat) bellekte tutar.</p>
+    <p>Kutudaki "Konum ▸ Konumu kaldır" ile konum ve son hava durumu cihazınızdan silinir; çıkış yaptığınızda da silinir.
+    Tahmin verisi MET Norway'indir ve <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" rel="noopener noreferrer">CC
+    BY 4.0</a> lisansıyla kullanılır.</p>
+  </div>
+
+  <div class="card">
+    <h2>Bağlantıyı kesmek ve silmek</h2>
+    <ul>
+      <li>Uygulamada Profil ▸ Entegrasyonlar ▸ Bağlantıyı kes: izin Google'da iptal edilir, belirteç sunucudan silinir.</li>
+      <li>İzni Google hesabınızdan da kaldırabilirsiniz:
+        <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</li>
+      <li>Instagram: Profil ▸ Entegrasyonlar ▸ Instagram ▸ Bağlantıyı kes: belirteç sunucudan silinir. Erişimi Instagram'da da
+        kaldırabilirsiniz: Ayarlar ▸ Uygulamalar ve web siteleri.</li>
+      <li>Telegram: Profil ▸ Entegrasyonlar ▸ Telegram (bot) ▸ Bağlantıyı kes: Telegram'daki mesaj adresi kaldırılır; sunucudaki
+        belirteç, kanal listesi ve saklanan Telegram mesajları silinir. Botun belirtecini Telegram'da @BotFather ile (/revoke)
+        yenileyebilir ya da botu silebilirsiniz.</li>
+      <li>Uygulamadaki kayıtları silebilirsiniz; silinenleri 30 gün boyunca çöp kutusundan geri getirebilirsiniz.</li>
+    </ul>
+  </div>
+
+  <hr>
+
+  <h2 lang="en">Privacy policy (English summary)</h2>
+  <div lang="en">
+    <p>MB.ONE is a personal productivity app (tasks, finance, agenda, clients, projects). Your records are stored on your
+    device and, when you sign in, synced to the app's Supabase database, where access rules let each user see only their
+    own records. When bot protection is on, the sign-in, sign-up and password reset forms use Cloudflare Turnstile:
+    Cloudflare processes the technical signals it needs to tell a person from a bot (IP address, browser characteristics);
+    MB.ONE does not see or store them (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare
+    Privacy Policy</a>). Only you merge a person's accounts (extra e-mail and phone, Telegram, Instagram) into a client card:
+    the app shows suggestions, and no account is linked until you tap Merge. The link is stored and synced with the card,
+    seen only by members of that workspace, and removed with Unlink or when the card is deleted; messages are not copied to
+    the card.</p>
+    <p>Connecting Google is optional and read-only. With <code>calendar.events.readonly</code> the app reads the title,
+    time, location, meeting link and your response for upcoming events in your primary calendar, shows them in your daily
+    plan and caches them only on your device. With <code>gmail.readonly</code> it reads only the sender, subject, date,
+    Gmail's short snippet and the unread/important labels of messages; message bodies and attachments are not read, and
+    emails are not stored anywhere. <code>openid</code> and <code>email</code> show which Google account is connected.
+    The app never writes to Google: it does not send email or change your calendar.</p>
+    <p>Google access tokens are stored encrypted on the server (Supabase Vault) and are never sent to your browser or
+    device. Google user data is used only to show it to you in the app. It is not shared, sold, used for advertising or
+    used to train AI models. MB.ONE's use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API
+    Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Optional browser mode (shown only when enabled): Gmail read in this mode goes from Google straight to your device;
+    it never passes through or is stored on MB.ONE's servers, and the access token stays for at most one hour in that
+    browser tab's memory and session storage. Connecting YouTube is optional and read-only (<code>youtube.readonly</code>)
+    and uses YouTube API Services: by connecting you agree to the
+    <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a>, and the
+    <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> applies. List data is
+    cached only on your device for at most 30 days. You can revoke access in the app or at
+    <a href="https://security.google.com/settings/security/permissions" rel="noopener noreferrer">Google security
+    settings</a>.</p>
+    <p>Connecting an Instagram professional account is optional and done per workspace through Instagram's own login. The
+    app asks for <code>instagram_business_basic</code> (account id, username, name, profile picture, follower, following and
+    media counts; your posts and their insights for reports) and, only if you turn them on, permissions to publish content
+    you approve, to list, reply to (with your approval) or hide comments, and to read conversations and send replies you
+    approve. Nothing is posted, replied or sent automatically. The Instagram access token is stored encrypted on the server
+    (Supabase Vault), refreshed there before it expires and never sent to your browser or device. Instagram data is used
+    only to show it to you and the members of that workspace in the app; it is not shared, sold, used for advertising or
+    used to train AI models. Disconnecting (Profile ▸ Integrations ▸ Instagram ▸ Disconnect) deletes the token from the
+    server; you can also remove access in Instagram under Settings ▸ Apps and websites.</p>
+    <p>Connecting a Telegram bot is optional and done per workspace. MB.ONE uses only the Telegram Bot API: it never connects to
+    your personal Telegram account and cannot read your personal chats. The bot token you enter once is stored encrypted on the
+    server (Supabase Vault) and never sent back to your browser or device. When someone messages the bot privately, Telegram
+    forwards the message to MB.ONE's server; only the sender's Telegram name and username, the message text (for files only the
+    caption and type), the time and the replies you approve are stored, for at most 30 days. Files are not downloaded and group
+    messages are not stored. If you save a message as a task or a note yourself (the form opens pre-filled and is saved only when
+    you tap Add), that task or note stays until you delete it. Which messages you have read and which chats you muted are kept
+    only on that device, never sent to the server, and removed from the device when you sign out. Nothing is posted or sent automatically: every channel post and every reply needs your explicit
+    approval, and the bot never replies on its own. Telegram data is shown only to you and the members of that workspace; it is
+    not shared, sold, used for advertising or used to train AI models. Disconnecting (Profile ▸ Integrations ▸ Telegram (bot) ▸
+    Disconnect) removes the webhook at Telegram and deletes the token, the channel list and the stored messages. The
+    <a href="https://telegram.org/privacy" rel="noopener noreferrer">Telegram Privacy Policy</a> also applies.</p>
+    <p>The weather box on the home screen is optional and off by default. If you tap "Use my location", your browser asks
+    for permission once; the location is rounded to about 1 km (two decimals) and kept only on your device. To get the
+    forecast, this rounded location is sent with your session to MB.ONE's server, which fetches the forecast from the
+    Norwegian Meteorological Institute (<a href="https://www.met.no/en" rel="noopener noreferrer">MET Norway</a>); your IP
+    address and account are not sent to MET Norway. MB.ONE does not store your location on the server; the server keeps a
+    place's forecast in memory for a short time (at most a few hours). "Location ▸ Remove location" in the box, or signing
+    out, deletes it from your device. Forecast data from MET Norway is used under
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+    <p>Disconnecting (Profile ▸ Integrations ▸ Disconnect) revokes access at Google and deletes the token from the server.
+    You can also remove access at
+    <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</p>
+  </div>
+</main>
+</body>
+</html>

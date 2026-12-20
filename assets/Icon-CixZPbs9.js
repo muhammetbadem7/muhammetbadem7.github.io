@@ -1,0 +1,1 @@
+import{t as e}from"./react-DN_YpDKP.js";var t=e();function n({icon:e,size:n=22,strokeWidth:r=1.75,...i}){return(0,t.jsx)(e,{size:n,strokeWidth:r,"aria-hidden":`true`,focusable:`false`,...i})}export{n as t};
