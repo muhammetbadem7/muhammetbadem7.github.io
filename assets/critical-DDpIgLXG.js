@@ -1,0 +1,1 @@
+function e(e){return e.category===`payments`||e.category===`sites`&&/^site:[^:]+:(renewal|hosting|down)(:|$)/.test(e.key)}export{e as t};
