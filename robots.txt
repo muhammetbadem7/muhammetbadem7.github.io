@@ -1,0 +1,5 @@
+# Tanıtım sayfası açık; uygulama ekranları 404 koduyla ve noindex ile döner, kişisel kayıt hiçbir sayfada sunucudan gelmez.
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammetbadem7.github.io/sitemap.xml
