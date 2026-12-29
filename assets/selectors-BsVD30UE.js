@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-DUjHZjTj.js";import{i as t}from"./react-DN_YpDKP.js";import{c as n}from"./workspaces-DVyf6-5_.js";var r=e(t(),1);function i(e){return[...e].sort((e,t)=>e.position-t.position||e.name.localeCompare(t.name,`tr`))}function a(){let e=n();return(0,r.useCallback)(t=>e===`all`||t.workspaceId===e,[e])}export{a as n,i as t};
