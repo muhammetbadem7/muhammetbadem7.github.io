@@ -51,17 +51,39 @@
 <body>
 <main>
   <h1>MB.ONE gizlilik politikası</h1>
-  <p class="muted">Son güncelleme: 29 Aralık 2026 · <a href="/">Uygulamaya dön</a></p>
+  <p class="muted">Son güncelleme: 30 Aralık 2026 · <a href="/">Uygulamaya dön</a></p>
 
   <p>MB.ONE kişisel kullanım için yapılmış bir iş ve hayat yönetimi uygulamasıdır: görevler, finans, ajanda, müşteriler ve
   projeler. Bu sayfa uygulamanın hangi bilgileri nasıl kullandığını anlatır.</p>
 
   <div class="card">
+    <h2>Kısaca: ne nereye gider</h2>
+    <p><strong>Hesap açmadan kullanırsanız</strong> görev, not, takvim, finans, müşteri, belge kayıtlarınız, eklediğiniz dosyalar ve
+    ayarlarınız yalnız bu cihazda, tarayıcının yerel deposunda durur; MB.ONE'ın sunucusuna gitmez.</p>
+    <p><strong>Hesapla giriş yaparsanız</strong> şunlar uygulamanın Supabase'deki veritabanına ve özel depolama alanına gider:</p>
+    <ul>
+      <li>kayıtlarınız: çalışma alanları, görevler, notlar, etkinlikler, projeler, finans, müşteriler ve görüşmeler, teklif, sipariş ve
+        stok, siteler, belgeler, alışkanlıklar, odak seansları, hedef ve bütçeler, kaydettikleriniz, haber kaynaklarınız, sosyal medya
+        planınız, mesaj şablonlarınız;</li>
+      <li>eklediğiniz fiş, fatura ve belge dosyaları, profil fotoğrafınız; adınız, kullanım amacınız ve Günüm düzeniniz;</li>
+      <li>günlük bulut yedeği açıksa (Profil ▸ Yedekleme'den kapatılır) bütün kayıtlarınızın, ayarlarınızın ve asistan sohbetinizin
+        kopyası;</li>
+      <li>telefon bildirimini açarsanız cihazınızın bildirim adresi, bildirim tercihleriniz ve sabah özeti için iki kısa işaret: öncelikli
+        öneri sayısı ile ilkinin başlığı, nakit açığı beklenen gün (tutarsız).</li>
+    </ul>
+    <p><strong>Hesapla da cihazınızda kalanlar:</strong> asistan sohbeti (bulut yedeği dışında), okundu işaretleri, dijital aktivite
+    süreleri, video geçmişi, tema ve görünüm tercihleri, hava durumu konumu, takvim önbelleği.</p>
+    <p><strong>Google'ın yapay zekâsı Gemini'ye</strong> yalnız sorduğunuz genel soru ya da seçtiğiniz haber gider (aşağıda). E-posta,
+    takvim, finans, müşteri ve belge içeriği hiçbir yapay zekâ hizmetine gönderilmez.</p>
+  </div>
+
+  <div class="card">
     <h2>Verileriniz nerede durur</h2>
     <ul>
-      <li>Girdiğiniz kayıtlar önce cihazınızda saklanır.</li>
+      <li>Girdiğiniz kayıtlar önce cihazınızda saklanır; internet yokken yaptığınız değişiklikler bağlantı gelince hesabınıza gider.</li>
       <li>Hesapla giriş yaptığınızda kayıtlarınız uygulamanın Supabase veritabanıyla eşitlenir. Veritabanı kuralları her
-        kullanıcının yalnız kendi kayıtlarını görmesine izin verir.</li>
+        kullanıcının yalnız kendi kayıtlarını görmesine izin verir. Çıkış yaptığınızda bu cihazdaki kopya silinir.</li>
+      <li>Uygulamanın dosyaları GitHub Pages'te barındırılır; GitHub, her web sunucusu gibi, sayfayı açan cihazın IP adresini görebilir.</li>
       <li>Giriş, hesap oluşturma ve şifre sıfırlama formlarında bot koruması açıksa Cloudflare Turnstile doğrulaması çalışır.
         Cloudflare, formu bir kişinin doldurduğunu anlamak için gereken teknik bilgileri (IP adresi, tarayıcı özellikleri)
         işler; MB.ONE bunları görmez ve saklamaz. Ayrıntı:
@@ -82,9 +104,10 @@
         etkinliklerin başlığı, zamanı, yeri, toplantı bağlantısı ve sizin katılım yanıtınız. Günlük planda gösterilir;
         çevrimdışıyken de görünsün diye yalnız cihazınızda saklanır.</li>
       <li><strong>Gmail</strong> (<code>gmail.readonly</code>): iletilerin gönderenini, konusunu, tarihini, Gmail'in kısa
-        önizleme metnini ve okunmamış ya da önemli işaretini. Bir e-postada "Tamamını oku"ya dokunursanız yalnız o iletinin
+        önizleme metnini ve okunmamış ya da önemli işaretini. E-postalar MB.ONE'ın sunucusu üzerinden cihazınıza gelir. Bir e-postada "Tamamını oku"ya dokunursanız yalnız o iletinin
         yazısı ve eklerinin adı da okunur; eklerin içi ve görseller indirilmez. E-postalar hiçbir yerde saklanmaz; yalnız
-        uygulama açıkken ekranda gösterilir. "Öne çıkanlar" bu yazıdan cihazınızda, kurallarla çıkarılır.</li>
+        uygulama açıkken ekranda gösterilir. "Öne çıkanlar" bu yazıdan cihazınızda, kurallarla çıkarılır. Bir e-postadan kendiniz görev
+        oluşturursanız konu, gönderen ve Gmail bağlantısı o görevin notuna yazılır ve görevle birlikte eşitlenir.</li>
       <li><strong>Hesabınızın e-posta adresi</strong> (<code>openid</code>, <code>email</code>): hangi Google hesabının
         bağlı olduğunu göstermek için.</li>
     </ul>
@@ -176,10 +199,36 @@
     haberin herkese açık metnidir; MB.ONE'ın sunucusu üzerinden Google'ın Gemini hizmetine gider. E-postalarınız, takviminiz,
     finans kayıtlarınız, belgeleriniz, adınız ve hesap bilginiz gönderilmez. E-posta adresi, telefon, IBAN, kart ve kimlik
     numarası gibi biçiminden tanınan kişisel bilgi içeren soru Google'a hiç iletilmez. MB.ONE soruyu ve yanıtı sunucuda
-    saklamaz; sohbet yalnız cihazınızda durur.</p>
+    saklamaz; sohbet cihazınızda durur ve günlük bulut yedeği açıksa yedeğinizin içinde yer alır.</p>
     <p>Uygulama Gemini'nin ücretsiz sürümünü kullanır. Google bu sürümde yazılanları ürünlerini geliştirmek için
     kullanabilir ve insan incelemecilere okutabilir; bu yüzden kişisel ya da gizli bilgi yazmayın. Google'ın kendi koşulları:
     <a href="https://ai.google.dev/gemini-api/terms" rel="noopener noreferrer">Gemini API Ek Hizmet Şartları</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Haberler, kaydettikleriniz ve videolar</h2>
+    <ul>
+      <li>Haber kaynakları MB.ONE'ın sunucusu üzerinden okunur; hangi haberi okuduğunuz yalnız cihazınızda tutulur. Haberin görseli ve
+        site simgesi yayıncının kendi sunucusundan yüklenir; yayıncı bu sırada IP adresinizi görebilir.</li>
+      <li>Kaydedilenler'e ya da Video Merkezi'ne YouTube veya TikTok bağlantısı eklerseniz başlık ve küçük resim o siteden, çerezsiz
+        istenir. Oynatıcı ya da gömülü gönderi (YouTube, TikTok, Instagram, X, Facebook, Telegram) yalnız siz açınca yüklenir; o andan
+        sonra ilgili sitenin kendi koşulları geçerlidir.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Bildirimler, sesli giriş, hata raporları ve site kontrolü</h2>
+    <ul>
+      <li><strong>Telefon bildirimleri</strong> varsayılan olarak kapalıdır. Açarsanız bildirim, tarayıcınızın bildirim hizmeti (Apple,
+        Google ya da Mozilla) üzerinden şifreli iletilir; kilit ekranında görevin adı yazmaz.</li>
+      <li><strong>Sesli giriş:</strong> arama kutusundaki mikrofon tarayıcınızın kendi konuşma tanıma hizmetini kullanır; ses, tarayıcının
+        üreticisine (Google ya da Apple) gidebilir. MB.ONE sesi almaz ve kaydetmez, yalnız çıkan yazıyı kullanır.</li>
+      <li><strong>Hata raporları</strong> varsayılan olarak kapalıdır. Açarsanız hatanın adı, kısaltılmış izi, ekranın yolu ve sürüm numarası
+        hesap kimliğinizle kaydedilir; e-posta adresleri, kimlikler ve uzun sayılar silinir, kayıtlarınız gitmez.</li>
+      <li><strong>Site kontrolü:</strong> Siteler bölümüne eklediğiniz adresleri MB.ONE'ın sunucusu düzenli açarak yanıt süresini ölçer.</li>
+      <li>Fiş, fatura ve barkod okuma, PDF hazırlama ve e-postaların türlere ayrılması cihazınızda yapılır; fotoğraflar okuma için hiçbir
+        sunucuya gönderilmez.</li>
+    </ul>
   </div>
 
   <div class="card">
@@ -206,7 +255,11 @@
       <li>Telegram: Profil ▸ Entegrasyonlar ▸ Telegram (bot) ▸ Bağlantıyı kes: Telegram'daki mesaj adresi kaldırılır; sunucudaki
         belirteç, kanal listesi ve saklanan Telegram mesajları silinir. Botun belirtecini Telegram'da @BotFather ile (/revoke)
         yenileyebilir ya da botu silebilirsiniz.</li>
-      <li>Uygulamadaki kayıtları silebilirsiniz; silinenleri 30 gün boyunca çöp kutusundan geri getirebilirsiniz.</li>
+      <li>Gemini: Profil ▸ Entegrasyonlar ▸ Gemini'deki "Genel soruları doğrudan yanıtlasın" anahtarını kapatın; siz "Gemini'ye sor"a
+        dokunmadıkça hiçbir soru gitmez.</li>
+      <li>Uygulamadaki kayıtları silebilirsiniz; silinenleri 30 gün boyunca çöp kutusundan geri getirebilirsiniz. Bulut yedeklerinizi
+        Profil ▸ Yedekleme'den tek tek silebilirsiniz.</li>
+      <li>Hesabınızın ve sunucudaki bütün kayıtlarınızın silinmesini Profil ▸ Yardım ve geri bildirim'den isteyebilirsiniz.</li>
     </ul>
   </div>
 
@@ -214,9 +267,12 @@
 
   <h2 lang="en">Privacy policy (English summary)</h2>
   <div lang="en">
-    <p>MB.ONE is a personal productivity app (tasks, finance, agenda, clients, projects). Your records are stored on your
-    device and, when you sign in, synced to the app's Supabase database, where access rules let each user see only their
-    own records. When bot protection is on, the sign-in, sign-up and password reset forms use Cloudflare Turnstile:
+    <p>MB.ONE is a personal productivity app (tasks, finance, agenda, clients, projects). Without an account your records, files and
+    settings stay on your device only. When you sign in, your records, the files you add, your name and home layout are synced to the
+    app's Supabase database and private storage, where access rules let each user see only their own records; if the daily cloud backup
+    is on, a copy of all records, settings and the assistant chat is stored there too. The assistant chat (outside that backup), read
+    marks, activity times, video history and weather location stay on the device. The app's files are hosted on GitHub Pages, which can
+    see the IP address of the device that opens the page. When bot protection is on, the sign-in, sign-up and password reset forms use Cloudflare Turnstile:
     Cloudflare processes the technical signals it needs to tell a person from a bot (IP address, browser characteristics);
     MB.ONE does not see or store them (<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare
     Privacy Policy</a>). Only you merge a person's accounts (extra e-mail and phone, Telegram, Instagram) into a client card:
@@ -228,7 +284,8 @@
     plan and caches them only on your device. With <code>gmail.readonly</code> it reads the sender, subject, date, Gmail's
     short snippet and the unread/important labels of messages. Only when you tap "Tamamını oku" on a message does it read
     the text of that message and the names of its attachments; attachment contents and images are not downloaded, and
-    emails are not stored anywhere. <code>openid</code> and <code>email</code> show which Google account is connected.
+    emails pass through MB.ONE's server to your device without being stored anywhere. If you create a task from an email yourself, its
+    subject, sender and Gmail link are written into that task and synced with it. <code>openid</code> and <code>email</code> show which Google account is connected.
     The app never writes to Google: it does not send email or change your calendar.</p>
     <p>Google access tokens are stored encrypted on the server (Supabase Vault) and are never sent to your browser or
     device. Google user data is used only to show it to you in the app. It is not shared, sold, used for advertising or
@@ -246,6 +303,12 @@
     not forwarded. The app uses Gemini's unpaid tier: Google may use what is sent to improve its products and human
     reviewers may read it, so do not type personal or confidential information
     (<a href="https://ai.google.dev/gemini-api/terms" rel="noopener noreferrer">Gemini API Additional Terms</a>).</p>
+    <p>News feeds are read through MB.ONE's server; article images load from the publisher, which can see your IP address. When you
+    save a YouTube or TikTok link, its title and thumbnail are requested from that site without cookies; players and embeds load only
+    when you open them. Phone notifications are off by default and, when on, are delivered encrypted through your browser vendor's push
+    service. Voice input uses your browser's own speech recognition, which may send audio to its vendor; MB.ONE never receives or
+    records audio. Error reports are off by default; when on, the error name, a shortened trace, the screen path and the app version are
+    stored with your account id, never your records. Receipt and barcode reading and email sorting run on your device.</p>
     <p>Optional browser mode (shown only when enabled): Gmail read in this mode goes from Google straight to your device;
     it never passes through or is stored on MB.ONE's servers, and the access token stays for at most one hour in that
     browser tab's memory and session storage. Connecting YouTube is optional and read-only (<code>youtube.readonly</code>)
@@ -284,7 +347,8 @@
     place's forecast in memory for a short time (at most a few hours). "Location ▸ Remove location" in the box, or signing
     out, deletes it from your device. Forecast data from MET Norway is used under
     <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>.</p>
-    <p>Disconnecting (Profile ▸ Integrations ▸ Disconnect) revokes access at Google and deletes the token from the server.
+    <p>You can ask for your account and all its server records to be deleted under Profil ▸ Yardım ve geri bildirim (Profile ▸ Help and
+    feedback). Disconnecting (Profile ▸ Integrations ▸ Disconnect) revokes access at Google and deletes the token from the server.
     You can also remove access at
     <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</p>
   </div>
