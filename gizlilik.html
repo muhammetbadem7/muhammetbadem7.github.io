@@ -51,7 +51,7 @@
 <body>
 <main>
   <h1>MB.ONE gizlilik politikası</h1>
-  <p class="muted">Son güncelleme: 18 Aralık 2026 · <a href="/">Uygulamaya dön</a></p>
+  <p class="muted">Son güncelleme: 29 Aralık 2026 · <a href="/">Uygulamaya dön</a></p>
 
   <p>MB.ONE kişisel kullanım için yapılmış bir iş ve hayat yönetimi uygulamasıdır: görevler, finans, ajanda, müşteriler ve
   projeler. Bu sayfa uygulamanın hangi bilgileri nasıl kullandığını anlatır.</p>
@@ -82,8 +82,9 @@
         etkinliklerin başlığı, zamanı, yeri, toplantı bağlantısı ve sizin katılım yanıtınız. Günlük planda gösterilir;
         çevrimdışıyken de görünsün diye yalnız cihazınızda saklanır.</li>
       <li><strong>Gmail</strong> (<code>gmail.readonly</code>): iletilerin gönderenini, konusunu, tarihini, Gmail'in kısa
-        önizleme metnini ve okunmamış ya da önemli işaretini. İletinin tamamı ve ekleri okunmaz. E-postalar hiçbir yerde
-        saklanmaz; yalnız uygulama açıkken ekranda gösterilir.</li>
+        önizleme metnini ve okunmamış ya da önemli işaretini. Bir e-postada "Tamamını oku"ya dokunursanız yalnız o iletinin
+        yazısı ve eklerinin adı da okunur; eklerin içi ve görseller indirilmez. E-postalar hiçbir yerde saklanmaz; yalnız
+        uygulama açıkken ekranda gösterilir. "Öne çıkanlar" bu yazıdan cihazınızda, kurallarla çıkarılır.</li>
       <li><strong>Hesabınızın e-posta adresi</strong> (<code>openid</code>, <code>email</code>): hangi Google hesabının
         bağlı olduğunu göstermek için.</li>
     </ul>
@@ -165,6 +166,19 @@
   </div>
 
   <div class="card">
+    <h2>Gemini (isteğe bağlı)</h2>
+    <p>Asistanda "Gemini'ye sor"a ya da bir haberde "Gemini ile özetle"ye siz dokunmadıkça hiçbir şey gönderilmez.
+    Dokunursanız yalnız yazdığınız soru (ve aynı sohbette Gemini'ye sorduğunuz son sorularla yanıtları) ya da seçtiğiniz
+    haberin herkese açık metni, MB.ONE'ın sunucusu üzerinden Google'ın Gemini hizmetine gider. E-postalarınız, takviminiz,
+    finans kayıtlarınız, belgeleriniz, adınız ve hesap bilginiz gönderilmez. E-posta adresi, telefon, IBAN, kart ve kimlik
+    numarası gibi biçiminden tanınan kişisel bilgi içeren soru Google'a hiç iletilmez. MB.ONE soruyu ve yanıtı sunucuda
+    saklamaz; sohbet yalnız cihazınızda durur.</p>
+    <p>Uygulama Gemini'nin ücretsiz sürümünü kullanır. Google bu sürümde yazılanları ürünlerini geliştirmek için
+    kullanabilir ve insan incelemecilere okutabilir; bu yüzden kişisel ya da gizli bilgi yazmayın. Google'ın kendi koşulları:
+    <a href="https://ai.google.dev/gemini-api/terms" rel="noopener noreferrer">Gemini API Ek Hizmet Şartları</a>.</p>
+  </div>
+
+  <div class="card">
     <h2>Hava durumu</h2>
     <p>Günüm'deki hava durumu kutusu isteğe bağlıdır ve varsayılan olarak kapalıdır. Açıp "Konumumu kullan"a basarsanız
     tarayıcınız konum izni sorar; konum yalnız bir kez alınır, yaklaşık 1 km'ye (iki ondalık basamağa) yuvarlanır ve yalnız
@@ -207,8 +221,9 @@
     the card.</p>
     <p>Connecting Google is optional and read-only. With <code>calendar.events.readonly</code> the app reads the title,
     time, location, meeting link and your response for upcoming events in your primary calendar, shows them in your daily
-    plan and caches them only on your device. With <code>gmail.readonly</code> it reads only the sender, subject, date,
-    Gmail's short snippet and the unread/important labels of messages; message bodies and attachments are not read, and
+    plan and caches them only on your device. With <code>gmail.readonly</code> it reads the sender, subject, date, Gmail's
+    short snippet and the unread/important labels of messages. Only when you tap "Tamamını oku" on a message does it read
+    the text of that message and the names of its attachments; attachment contents and images are not downloaded, and
     emails are not stored anywhere. <code>openid</code> and <code>email</code> show which Google account is connected.
     The app never writes to Google: it does not send email or change your calendar.</p>
     <p>Google access tokens are stored encrypted on the server (Supabase Vault) and are never sent to your browser or
@@ -216,6 +231,13 @@
     used to train AI models. MB.ONE's use and transfer of information received from Google APIs adheres to the
     <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API
     Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Gemini is optional. Nothing is sent unless you tap "Gemini'ye sor" or "Gemini ile özetle". Then only the question you
+    typed (with your last few Gemini questions and answers in that chat) or the public text of the news item you chose goes
+    through MB.ONE's server to Google's Gemini service. Your emails, calendar, finance records, documents, name and account
+    are not sent, and a question that contains recognisable personal data (email address, phone, IBAN, card or ID number) is
+    not forwarded. The app uses Gemini's unpaid tier: Google may use what is sent to improve its products and human
+    reviewers may read it, so do not type personal or confidential information
+    (<a href="https://ai.google.dev/gemini-api/terms" rel="noopener noreferrer">Gemini API Additional Terms</a>).</p>
     <p>Optional browser mode (shown only when enabled): Gmail read in this mode goes from Google straight to your device;
     it never passes through or is stored on MB.ONE's servers, and the access token stays for at most one hour in that
     browser tab's memory and session storage. Connecting YouTube is optional and read-only (<code>youtube.readonly</code>)
