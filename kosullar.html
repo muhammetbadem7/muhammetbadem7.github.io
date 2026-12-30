@@ -10,21 +10,21 @@
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #f4f5f7;
+    --bg: #f1f2f5;
     --card: #ffffff;
-    --ink: #101318;
-    --ink-2: #56606f;
-    --line: rgba(16, 24, 40, 0.09);
-    --accent: #176fa3;
+    --ink: #15171c;
+    --ink-2: #4d535f;
+    --line: #d9dce3;
+    --accent: #3a47dc;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #08090b;
-      --card: #121417;
-      --ink: #f3f5f8;
-      --ink-2: #a9b0bc;
-      --line: rgba(255, 255, 255, 0.1);
-      --accent: #74c7ee;
+      --bg: #0b0c10;
+      --card: #181a20;
+      --ink: #f5f6f8;
+      --ink-2: #aab0bc;
+      --line: rgba(255, 255, 255, 0.12);
+      --accent: #a3acff;
     }
   }
   * { box-sizing: border-box; }
@@ -36,13 +36,13 @@
     -webkit-text-size-adjust: 100%;
   }
   main { max-width: 680px; margin: 0 auto; padding: 32px 16px 56px; }
-  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h1 { font-size: 32px; line-height: 1.12; margin: 0 0 6px; letter-spacing: -0.03em; }
   h2 { font-size: 19px; margin: 28px 0 8px; }
   .muted { color: var(--ink-2); font-size: 14px; }
   ul { padding-left: 20px; margin: 8px 0; }
   li { margin: 4px 0; }
   a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 18px 14px; margin-top: 20px; }
+  .card { background: var(--card); border-radius: 28px; padding: 6px 22px 16px; margin-top: 20px; }
 </style>
 </head>
 <body>

@@ -10,8 +10,8 @@
   "display": "standalone",
   "display_override": ["standalone"],
   "orientation": "portrait",
-  "background_color": "#06080e",
-  "theme_color": "#06080e",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
   "categories": ["productivity", "lifestyle", "finance"],
   "prefer_related_applications": false,
   "icons": [
